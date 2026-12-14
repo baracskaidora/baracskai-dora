@@ -62,3 +62,4 @@ const emit = defineEmits<{ visszahozta: [id: number] }>()
   background: #1b5e20;
 }
 </style>
+

@@ -36,3 +36,4 @@ const emit = defineEmits<{ visszahozta: [id: number] }>()
   font-style: italic;
 }
 </style>
+

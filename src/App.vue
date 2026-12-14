@@ -3,7 +3,6 @@ import { ref } from 'vue'
 import type { Konyv } from '@/types/konyv'
 import KonyvLista from '@/components/KonyvLista.vue'
 
-// Az alkalmazás adatai: a kölcsönzött könyvek listája
 const konyvek = ref<Konyv[]>([
   { id: 1, cim: 'A Pál utcai fiúk', szerzo: 'Molnár Ferenc', hatarido: '2026-12-18' },
   { id: 2, cim: 'Egri csillagok', szerzo: 'Gárdonyi Géza', hatarido: '2026-12-22' },
@@ -11,7 +10,6 @@ const konyvek = ref<Konyv[]>([
   { id: 4, cim: 'Légy jó mindhalálig', szerzo: 'Móricz Zsigmond', hatarido: '2027-01-15' },
 ])
 
-// Visszahozott könyv törlése a listából
 function visszahoz(id: number) {
   konyvek.value = konyvek.value.filter((konyv) => konyv.id !== id)
 }
