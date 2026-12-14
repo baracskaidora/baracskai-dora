@@ -17,7 +17,6 @@ const emit = defineEmits<{ visszahozta: [id: number] }>()
     />
   </ul>
 
-  <!-- Szorgalmi: ha a lista üres, jelenjen meg ez a szöveg (különben ne) -->
   <p v-if="props.konyvek.length === 0" class="ures">Minden könyvet visszahoztál! 🎉</p>
 </template>
 
